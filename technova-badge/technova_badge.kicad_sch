@@ -2721,7 +2721,7 @@
 		(uuid "8ae13d75-2059-4b32-aec2-010a4af8f326")
 	)
 	(label
-		"FIS"
+		"VBUS"
 		(at 68.58 44.45 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "1ed6fb52-70a1-4a91-b58e-59f9956f3dda")
@@ -2917,7 +2917,7 @@
 		(uuid "5f02eb23-8166-4575-b464-521974b98e16")
 	)
 	(label
-		"FIS"
+		"VBUS"
 		(at 53.34 46.99 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "32e6e2d2-2696-42fa-bc5b-43632af6a550")
@@ -2986,7 +2986,7 @@
 		(uuid "34478542-108d-468a-a7d5-fc219800a98d")
 	)
 	(label
-		"FIS"
+		"VBUS"
 		(at 102.87 57.15 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "ca459457-1094-406c-b166-bd130488768b")
@@ -3036,7 +3036,7 @@
 		(uuid "e87cb375-fe66-43f8-9ad3-aaac98af1072")
 	)
 	(label
-		"FIS"
+		"VBUS"
 		(at 115.57 46.99 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e01a6115-f936-40a7-9dd3-f641c439ae13")
@@ -3058,7 +3058,7 @@
 		(uuid "29727dbc-623d-48d1-a962-018e735d124a")
 	)
 	(label
-		"FI"
+		"TEMP"
 		(at 128.27 62.23 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "cdb94020-447f-4684-9b23-dc9adc767d5d")
@@ -4952,7 +4952,7 @@
 		(uuid "2433b7f0-0936-4853-b29c-f5b9a425521d")
 	)
 	(label
-		"FIS"
+		"VBUS"
 		(at 100.33 88.9 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "7b1146bf-8ac9-4e5b-bf09-378fd06b771d")
@@ -5136,7 +5136,7 @@
 		(uuid "7cdc427c-4c9f-4676-b06a-59d0b660c52f")
 	)
 	(label
-		"FI"
+		"TEMP"
 		(at 152.4 48.26 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "753e2117-3517-464f-93cd-034bed1dc896")
@@ -5242,7 +5242,7 @@
 		(uuid "f5d30245-c2c1-486c-a857-fb35ed7e014a")
 	)
 	(text
-		"OLED: ER-OLED013A1-1W (SSD1306) in a FH12-30S ZIF, I2C mode (BS0=0 BS1=1 BS2=0, D/C#=0), address 0x3C."
+		"OLED: ER-OLED013A1-1W (SSD1306) on a 30-pin 0.5 mm FPC connector (XUNPU FPC-05F-30PH20), I2C mode (BS0=0 BS1=1 BS2=0, D/C#=0), address 0x3C."
 		(exclude_from_sim no)
 		(at 25.4 265.43 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -6334,7 +6334,7 @@
 		)
 		(property "Datasheet" "~" (at 267.97 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Description" "" (at 267.97 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C12530" (at 267.97 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C307418" (at 267.97 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "b29dde3c-e550-49e0-bb39-079f54186128"))
 		(pin "2" (uuid "30a80eca-43c6-4464-abae-6a97fd8056ac"))
 		(instances

@@ -66,7 +66,7 @@
 			)
 		)
 	)
-	(descr "NFC loop antenna, 42 mm OD, 6 turns, 0.30 mm trace / 0.30 mm gap, 2.78 uH (tuned for NT3H2111 50 pF @ 13.56 MHz). Generated with Kicad-NFC-Coil-Generator by Tanguy Dietrich (github.com/YugnatD/Kicad-NFC-Coil-Generator). Pads sit inside the trace ends (generator put them 0.45 mm off, corner-touching the ends and butting pad 1 against turn 2). Inner end (pad 2) needs a via + bridge on the other layer.")
+	(descr "NFC loop antenna, 42 mm OD, 6 turns, 0.30 mm trace / 0.30 mm gap, 2.78 uH (tuned for NT3H2111 50 pF @ 13.56 MHz). Generated with Kicad-NFC-Coil-Generator by Tanguy Dietrich (github.com/YugnatD/Kicad-NFC-Coil-Generator). Inner end (pad 2) needs a via + bridge on the other layer.")
 	(net_tie_pad_groups "1,2")
 	(attr smd exclude_from_pos_files exclude_from_bom)
 	(fp_poly
