@@ -28,7 +28,7 @@ Files are in `technova-badge/`, schematic PDF is `technova-badge/technova_badge-
   <img src="images/star_back.png" width="49%">
 </p>
 
-- Orion drawn in 7 red 0603 LEDs
+- Orion drawn in 7 amber 0603 LEDs
 - ATtiny202, programmed over UPDI
 - One button for modes and soft power off
 - Runs off a CR1220 coin cell

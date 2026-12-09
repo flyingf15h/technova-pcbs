@@ -610,14 +610,14 @@
 		(uuid "12d9562c-178c-5237-989b-df2c40a224f3")
 	)
 	(text
-		"7 red LEDs charlieplexed on PA2 / PA6 / PA7 / PA1, one 100R per line."
+		"7 amber LEDs charlieplexed on PA2 / PA6 / PA7 / PA1, one 100R per line."
 		(exclude_from_sim no)
 		(at 20.32 27.94 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "849501e0-31ce-51c1-82da-73e622f39791")
 	)
 	(text
-		"Betelgeuse D1  Bellatrix D2  Alnitak D3  Alnilam D4  Mintaka D5  Saiph D6  Rigel D7"
+		"Betelgeuse D1  Bellatrix D2  Alnitak D3  Meissa D4  Mintaka D5  Saiph D6  Rigel D7"
 		(exclude_from_sim no)
 		(at 20.32 34.29 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -954,7 +954,7 @@
 		(uuid "b9ee4450-e416-44bd-8958-e3631a48d3ac")
 	)
 	(wire
-		(pts (xy 200.66 82.55) (xy 200.66 93.98))
+		(pts (xy 200.66 82.55) (xy 200.66 104.14))
 		(stroke (width 0) (type default))
 		(uuid "a59e70c8-4fd2-4900-bc42-355d1a18c333")
 	)
@@ -1088,14 +1088,9 @@
 		(uuid "773afbb0-e4ad-4630-8a20-1d97a03a937d")
 	)
 	(wire
-		(pts (xy 175.26 93.98) (xy 200.66 93.98))
+		(pts (xy 175.26 93.98) (xy 213.36 93.98))
 		(stroke (width 0) (type default))
 		(uuid "afda9cc7-bf44-43c1-bf36-10b48c2e2d9f")
-	)
-	(wire
-		(pts (xy 200.66 93.98) (xy 213.36 93.98))
-		(stroke (width 0) (type default))
-		(uuid "071a497b-e6ff-4a2b-af37-226ad9a68309")
 	)
 	(wire
 		(pts (xy 213.36 93.98) (xy 226.06 93.98))
@@ -1108,8 +1103,7 @@
 		(color 0 0 0 0)
 		(uuid "2b5de9b6-59e7-49bc-ad91-994d06d0007d")
 	)
-	(junction
-		(at 200.66 93.98)
+	(junction (at 200.66 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c693e18f-fe37-4542-8915-2c1e76719920")
@@ -1138,9 +1132,14 @@
 		(uuid "d8fafd4a-004c-490f-a92b-33829fbbaf4e")
 	)
 	(wire
-		(pts (xy 175.26 104.14) (xy 213.36 104.14))
+		(pts (xy 175.26 104.14) (xy 200.66 104.14))
 		(stroke (width 0) (type default))
-		(uuid "603ac3a0-83e5-4ba6-b742-13fa00caa915")
+		(uuid "0c47d5eb-e7b3-42aa-adfd-8bbfa47e45c9")
+	)
+	(wire
+		(pts (xy 200.66 104.14) (xy 213.36 104.14))
+		(stroke (width 0) (type default))
+		(uuid "3a444650-58d0-43f1-98d5-93b9766c8183")
 	)
 	(wire
 		(pts (xy 213.36 104.14) (xy 238.76 104.14))
@@ -1286,6 +1285,8 @@
 		)
 		(property "Datasheet" "" (at 91.44 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C2052951" (at 91.44 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "ATTINY202-SSNR" (at 91.44 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "MICROCHIP" (at 91.44 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "034bdb8b-7659-5f0b-b950-d3eb7268623b"))
 		(pin "8" (uuid "a5bb5c49-8de8-5991-ae60-2b64297d8349"))
 		(pin "6" (uuid "a77f4f62-0f11-5ca6-8149-a9f6491b3dc9"))
@@ -1317,6 +1318,8 @@
 		)
 		(property "Datasheet" "" (at 35.56 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C7498147" (at 35.56 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "XDCR-1220-006" (at 35.56 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Lian Xin Technology" (at 35.56 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "25a8cb5e-2732-5761-a1df-2c6b11b155a7"))
 		(pin "2" (uuid "54135e01-30f0-55b9-9734-913d37b5f4ae"))
 		(instances
@@ -1342,6 +1345,8 @@
 		)
 		(property "Datasheet" "" (at 55.88 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C1525" (at 55.88 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CL05B104KO5NNNC" (at 55.88 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 55.88 91.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "f02a0445-f420-580e-8380-3499652fc6ae"))
 		(pin "2" (uuid "5ffb4431-776c-5808-b093-a78eb16a1436"))
 		(instances
@@ -1367,6 +1372,8 @@
 		)
 		(property "Datasheet" "" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C106232" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "RC0402FR-07100RL" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "f6bfc8cd-3a80-54c1-ac96-58920b150334"))
 		(pin "2" (uuid "3c6bb542-7313-5db2-b11e-3af4b4e9b9b9"))
 		(instances
@@ -1392,6 +1399,8 @@
 		)
 		(property "Datasheet" "" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C106232" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "RC0402FR-07100RL" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "65abc823-6d4c-55d2-8e61-153e863f5c70"))
 		(pin "2" (uuid "8efcbaad-5368-5b4c-a108-7f3c5fd33188"))
 		(instances
@@ -1417,6 +1426,8 @@
 		)
 		(property "Datasheet" "" (at 139.7 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C106232" (at 139.7 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "RC0402FR-07100RL" (at 139.7 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 139.7 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "db4ea209-8881-558e-a32e-1559f7ad9205"))
 		(pin "2" (uuid "58a3449f-72c2-5260-a044-65ae3f712799"))
 		(instances
@@ -1442,6 +1453,8 @@
 		)
 		(property "Datasheet" "" (at 139.7 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C106232" (at 139.7 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "RC0402FR-07100RL" (at 139.7 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 139.7 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "21128bfb-c8b3-5d6e-96e2-811d6f6f6f87"))
 		(pin "2" (uuid "a1a5f2c4-9813-518a-95aa-c512771cc7e5"))
 		(instances
@@ -1458,7 +1471,7 @@
 		(dnp no)
 		(uuid "53ac2761-3539-5991-8c2e-0cf6819d163f")
 		(property "Reference" "D1" (at 166.2 77.47 90) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 166.9 80.01 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 166.9 80.01 90) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1466,7 +1479,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 162.56 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 162.56 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 162.56 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 162.56 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 162.56 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "0e81851b-1f25-5063-ac34-fcb77219e0b1"))
 		(pin "2" (uuid "44ca32de-919e-52d0-ae10-1ccfb881147c"))
 		(instances
@@ -1483,7 +1498,7 @@
 		(dnp no)
 		(uuid "f720ad99-572a-5a4f-8825-963d5a21bd4d")
 		(property "Reference" "D2" (at 178.9 97.79 270) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 179.6 100.33 270) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 179.6 100.33 270) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1491,7 +1506,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 175.26 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 175.26 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 175.26 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 175.26 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 175.26 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "858bed94-bc81-5e55-b397-f3eee4ce66c8"))
 		(pin "2" (uuid "397885c2-0a16-59f6-88e9-7c1a29ee070a"))
 		(instances
@@ -1508,7 +1525,7 @@
 		(dnp no)
 		(uuid "49a8f46b-f80c-5584-baff-fe0af54ea01d")
 		(property "Reference" "D3" (at 191.6 77.47 270) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 192.3 80.01 270) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 192.3 80.01 270) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1516,7 +1533,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 187.96 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 187.96 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 187.96 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 187.96 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 187.96 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "e92d68ef-3269-5102-8870-4ce9d7c74fe2"))
 		(pin "2" (uuid "1d49df31-1bd7-5e40-8cd9-e593349ae7ad"))
 		(instances
@@ -1533,7 +1552,7 @@
 		(dnp no)
 		(uuid "677de6e9-7aee-5da9-869c-326939f0cc01")
 		(property "Reference" "D4" (at 204.3 77.47 270) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 205 80.01 270) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 205 80.01 270) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1541,7 +1560,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 200.66 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 200.66 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 200.66 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 200.66 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 200.66 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "22d85d62-335a-5ab8-bc2b-9158ac3ec211"))
 		(pin "2" (uuid "4ee31df2-bdf0-51cc-b092-9133db68f582"))
 		(instances
@@ -1558,7 +1579,7 @@
 		(dnp no)
 		(uuid "a398dcda-1455-53da-bece-815253b85981")
 		(property "Reference" "D5" (at 217 97.79 90) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 217.7 100.33 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 217.7 100.33 90) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1566,7 +1587,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 213.36 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 213.36 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 213.36 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 213.36 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 213.36 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "342f5f22-69ae-553a-8afa-d854f951b977"))
 		(pin "2" (uuid "57669b45-cec0-59e8-b27d-235eae9affc8"))
 		(instances
@@ -1583,7 +1606,7 @@
 		(dnp no)
 		(uuid "2e06842a-602b-54ab-b4a5-49fe66d1b953")
 		(property "Reference" "D6" (at 229.7 77.47 90) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 230.4 80.01 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 230.4 80.01 90) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1591,7 +1614,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 226.06 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 226.06 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 226.06 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 226.06 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 226.06 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "ab746d0a-8254-5c04-9d76-434736122948"))
 		(pin "2" (uuid "7dd1c84d-2bd6-538f-8602-ebcea05291c3"))
 		(instances
@@ -1608,7 +1633,7 @@
 		(dnp no)
 		(uuid "d6c3d29c-b566-54bf-8c8f-881ac2aaf063")
 		(property "Reference" "D7" (at 242.4 87.63 270) (effects (font (size 1.27 1.27))))
-		(property "Value" "RED" (at 243.1 90.17 270) (effects (font (size 1.27 1.27))))
+		(property "Value" "AMBER" (at 243.1 90.17 270) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"star_fp:LED_0603_1608Metric"
@@ -1616,7 +1641,9 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" "" (at 238.76 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 238.76 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C111340" (at 238.76 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KT-0603O" (at 238.76 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Hubei KENTO Elec" (at 238.76 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "828db95d-4d05-5d29-92d0-c05f1c2b9f80"))
 		(pin "2" (uuid "40420ac6-5ea1-5537-a461-79f20353dba5"))
 		(instances
@@ -1642,6 +1669,8 @@
 		)
 		(property "Datasheet" "" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC" "C528025" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "TS-1187A-C-H-B" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "XKB Connection" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "c2dd507c-a955-53ed-9170-b01912e9cc6b"))
 		(pin "2" (uuid "3157abdf-a408-51ee-9b9e-055905853201"))
 		(instances
